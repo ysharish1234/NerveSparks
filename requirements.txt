@@ -1,0 +1,5 @@
+gitpython
+sentence-transformers
+chromadb
+streamlit
+openai
